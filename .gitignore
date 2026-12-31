@@ -1,0 +1,32 @@
+# Jupyter & Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Keras Tuner & Model Checkpoints / Weights
+untitled_project/
+tuner_dir/
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Large datasets & archives
+*.zip
+Youtube/ANN/HIGGS/HIGGS.csv
+Youtube/ANN/US Accident/US_Accidents_March23.csv
+Youtube/ANN/NYC Taxi Trip Duration/NYC.csv
+Youtube/ANN/Numbers/mnist_train.csv
+Youtube/ANN/Numbers/mnist_test.csv
+Youtube/CNN/Number/mnist_train.csv
+Youtube/CNN/Number/mnist_test.csv
+Youtube/ANN/Forest/covtype.csv
+Youtube/ANN/House Prices/output.png
+College/lab 4/train.csv
+College/lab 4/test.csv
+
+# Large image dataset folders
+Youtube/CNN/Cat Vs dog 3/
+Youtube/CNN/Cat vs Dogs 1/
+Youtube/CNN/Cats vs Dogs/
+Youtube/CNN/POKEMON/images/
